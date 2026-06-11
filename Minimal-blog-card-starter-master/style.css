@@ -1,0 +1,80 @@
+@charset "UTF-8";
+
+:root {
+    --title-font-family: 'Sora', Times New Roman, serif;
+    --title-font-size: 18px;
+    --body-font-size: 14px;
+    --small-text-font-size: 12px;
+    --tag-font-size: 10px;
+    /* COLORS */
+    --design-text-color: #7C19EE;
+    --design-background-color: #F2EAFD;
+    --card-shadow-color: #E5EAF0;
+    --body-background-color: #FAFAF9;
+    --card-background-color: #FFFFFF;
+    --title-text-color: #20293A;
+    --small-text-color: #394150;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: var(--body-font-family);
+    font-size: var(--body-font-size);
+    background-color: var(--body-background-color);
+}
+
+.cactus-card {
+    box-sizing: border-box;
+    box-shadow: 8px 8px 20px 0 rgba(85, 85, 85, 0.08);
+    width: 368px;
+    height: 266px;
+    background-color: var(--card-background-color);
+}
+
+#card {
+    justify-content: center;
+    margin-top: 130px;
+}
+
+tag {
+    font-family: var(--title-font-family);
+    font-size: var(--tag-font-size);
+    color: var(--design-text-color);
+    background-color: var(--design-background-color);
+}
+
+h1 {
+    font-family: var(--title-font-family);
+    font-size: var(--title-font-size);
+    color: var(--title-text-color);
+}
+
+p {
+    font-family: var(--title-font-family);
+    font-size: var(--small-text-font-size);
+    color: var(--small-text-color);
+}
+
+h4 {
+    font-family: var(--title-font-family);
+    font-size: var(--small-text-font-size);
+    color: var(--small-text-color);
+}
+
+.author-info {
+    font-size: 14px;
+    text-align: center;
+    margin: 0 auto;
+    padding: 0;
+    color: rgb(55, 65, 81);
+}
+
+.author-info a {
+    text-decoration: none;
+}
